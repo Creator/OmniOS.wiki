@@ -17,4 +17,4 @@ Some of the more obvious features will be:
 
 ### What **ORIGINAL** features can I expect?
 =============
-- Aware (you can find out more about this feature here )
+- Aware (you can find out more about this feature [here](https://github.com/TheOnlyCreator/TheOS/wiki/Aware) )
