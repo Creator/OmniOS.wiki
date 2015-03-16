@@ -19,4 +19,4 @@ As the name suggests, it is supposed to be **The** (see the link with the name?)
 ### When can I expect the first release?
 ===========
 
-I am not going to set a date, because this is going to force me to publish content without any quality. Rather, I will continue coding it, and when I think it is acceptable for the public, I will release it. One the main factors that are stpping me right now is Interact. If you help me figuring out what the problem, you are welcome to tell me. Of course, you have the right to download the current code, even if I have not released it officially.
+I am not going to set a date, because this is going to force me to publish content without any quality. Rather, I will continue coding it, and when I think it is acceptable for the public, I will release it. One the main factors that are stopping me right now is Interact. If you help me figuring out what the problem is, you are welcome to tell me. Of course, you have the right to download the current code, even if I have not released it officially.
