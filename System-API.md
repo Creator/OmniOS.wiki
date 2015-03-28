@@ -9,8 +9,11 @@ You can use these commands:
 
 ## NewTask
 
-Usage:\n
+Usage:
+
 `System.newTask(Name,Title,Arguments)` 
 
-Name: The name of the program you want to launch. All programs are stored in the directory \n "TheOS/Programs/".
+Name: The name of the program you want to launch. All programs are stored in the directory
+
+ "TheOS/Programs/".
 
