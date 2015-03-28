@@ -13,15 +13,26 @@ Usage:
 
 `System.newTask(Name,Title,Arguments)` 
 
-Name: The name of the program you want to launch. All programs are stored in the directory
+1. Name: The name of the program you want to launch. All programs are stored in the directory
  `TheOS/Programs/`.
 
-Title: The title of the program you are running.
+2. Title: The title of the program you are running.
 
-Arguments: I guess this pretty self explanatory.
+3. Arguments: I guess this pretty self explanatory.
 
 Example:
 
 `System.newTask("FileX","File Browser","copy","TheOS","TheOS.backup")`
 
 This command loads the FileX programs, sets its title to File Browser and passes the arguments "copy","TheOS" and "TheOS.backup".
+
+--------------------------------
+
+##Reboot
+
+Usage: 
+
+`System.reboot()`
+
+
+***
