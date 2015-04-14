@@ -1,9 +1,9 @@
-# Welcome to the TheOS wiki!
+# OmniOS - The OS that can do anything
 
-### What is TheOS?
+### What is OmniOS?
 ===============
 
-As the name suggests, it is supposed to be **The** (see the link with the name?) ultimate OS. I had the idea to start developing it when I saw a lot of "operating systems" on the ComputerCraft. Most of these OS, let's call them startrup programs, are based on a YouTube tutorial made by a certain NDFJay. The problems is that they are all the same, with little or no creativity. Of course there are exceptions, as the excellent OneOS and NinOS (correct me if I have missed something).
+As the name suggests, it is supposed to be The OS that can do anything (FYI, in latin, Omni means all). I had the idea to start developing it when I saw a lot of "operating systems" on the ComputerCraft. Most of these OS, let's call them startrup programs, are based on a YouTube tutorial made by a certain NDFJay. The problems is that they are all the same, with little or no creativity. Of course there are exceptions, as the excellent OneOS and NinOS (correct me if I have missed something).
 
 ### What features can I expect?
 ==============
