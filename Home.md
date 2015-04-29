@@ -10,11 +10,14 @@ As the name suggests, it is supposed to be The OS that can do anything (FYI, in 
 - multitasking
 - highly customizable
 - sandboxed programs
-- special filesystem with permission
+- special filesystem with permissions
+- launching programs on monitors
 
 ### What **ORIGINAL** features can I expect?
 =============
+
 - Aware (you can find out more about this feature [here](https://github.com/TheOnlyCreator/TheOS/wiki/Aware) )
+- Working in game internet
 
 ### When can I expect the first release?
 ===========
