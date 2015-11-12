@@ -2,12 +2,16 @@
 
 ## How do I interact with the OS?
 
-You can use these commands:
-* newTask
+###Methods:
+
+* launch
+* message
+* setSideBarColor
+* 
 
 ------------------------------------------------
 
-## NewTask
+## launch
 
 Usage:
 
