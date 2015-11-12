@@ -4,21 +4,21 @@
 
 ### Methods:
 
-* launch
-* message
-* setSideBarColor
-* setSidebarTextColor  
-* getName  
-* getRunning  
-* getMessages
-* broadcast  
-* switch  
-* list
+* [`launch`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#launch)
+* [`message`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#message)
+* [`setSidebarColor`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#setSidebarColor)
+* [`setSidebarTextColor`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#setSidebarTextColor)
+* [`getName`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getName)  
+* [`getRunning`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getRunning)  
+* [`getMessages`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getMessages)
+* [`broadcast`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#broadcast)  
+* [`switch`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#switch)  
+* [`list`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#list)
 
 ### Variables
 
-* tag  
-* version  
+* [`tag`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#tag)  
+* [`version`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#version)  
 
 ------------------------------------------------
 
