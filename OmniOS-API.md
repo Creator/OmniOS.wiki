@@ -13,6 +13,7 @@
 * getMessages
 * broadcast  
 * switch  
+* list
 
 ### Variables
 
@@ -42,7 +43,18 @@ Example:
 
 ## message
 
-This functions allows you to use the inter-process communication system. The function send messages to another thread. The messages can be retrieved in two ways. The first one is through the function 
+This functions allows you to use the inter-process communication system. The function send messages to another thread. The messages can be retrieved in two ways. The first one is through the function [`getMessages`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getMessages) or by putting `Kernel_messages` as the first argument to `coroutine.yield`.
+
+Usage:  
+
+`OmniOS.message(thread,message)`  
+
+1. thread: the thread the message should be sent to. It has to be a number. If you don't know the number of the thread, you can retrieve all the information about the thread through [`list`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#list).
+
+2. message: this can be any variable type. Even a thread. Don't believe me? Try for yourself.
+
+Example:  
+`OmniOS.message(3,{aFunc = function() print("wow") end, aThread = coroutine.wrap( function() while true do print("mor wow")  coroutine.yield() end end)})`
 
 
 ***
