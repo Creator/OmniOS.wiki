@@ -1,13 +1,18 @@
-# System API
+# OmniOS API
 
-## How do I interact with the OS?
+## How do I interact with OmniOS?
 
 ###Methods:
 
 * launch
 * message
 * setSideBarColor
-* 
+* setSidebarTextColor  
+* getName  
+* getRunning  
+* getMessages
+* broadcast  
+* switch  
 
 ------------------------------------------------
 
@@ -15,7 +20,7 @@
 
 Usage:
 
-`OmniOS.newTask(Name,Title,Arguments)` 
+`OmniOS.launch(name,parent)`
 
 1. Name: The name of the program you want to launch. All programs are stored in the directory
  `TheOS/Programs/`.
@@ -34,7 +39,7 @@ This command loads the FileX programs, sets its title to File Browser and passes
 
 ##Reboot
 
-Usage: 
+Usage:
 
 `System.reboot()`
 
