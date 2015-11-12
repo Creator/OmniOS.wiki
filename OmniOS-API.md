@@ -56,5 +56,34 @@ Usage:
 Example:  
 `OmniOS.message(3,{aFunc = function() print("wow") end, aThread = coroutine.wrap( function() while true do print("mor wow")  coroutine.yield() end end)})`
 
+--------------------------------------------------
 
-***
+## setSidebarColor
+
+This function allows you to change the color of the sidebar. Pretty nice, isn't it?  
+
+Usage:  
+
+`OmniOS.setSidebarColor(color)`
+
+1. color: the color the sidebar will be set to.
+
+Example:  
+`OmniOS.setSidebarColor(colors.cyan)`  
+
+-------------------------------------------
+
+## setSidebarColor
+
+This function allows you to change the text color of the sidebar. Pretty nice too, isn't it?  
+
+Usage:  
+
+`OmniOS.setSidebarTextColor(color)`
+
+1. color: the color the text in the sidebar will be set to. The text is always `<`.
+
+Example:  
+`OmniOS.setSidebarTextColor(colors.orange)`  
+
+------------------------------------------------
