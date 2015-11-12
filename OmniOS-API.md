@@ -11,7 +11,7 @@ You can use these commands:
 
 Usage:
 
-`System.newTask(Name,Title,Arguments)` 
+`OmniOS.newTask(Name,Title,Arguments)` 
 
 1. Name: The name of the program you want to launch. All programs are stored in the directory
  `TheOS/Programs/`.
