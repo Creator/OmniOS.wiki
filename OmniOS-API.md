@@ -2,7 +2,7 @@
 
 ## How do I interact with OmniOS?
 
-###Methods:
+### Methods:
 
 * launch
 * message
@@ -14,9 +14,16 @@
 * broadcast  
 * switch  
 
+### Variables
+
+* tag  
+* version  
+
 ------------------------------------------------
 
 ## launch
+
+This function allows you to start a new thread.
 
 Usage:
 
@@ -33,11 +40,9 @@ Example:
 
 --------------------------------
 
-##Reboot
+## message
 
-Usage:
-
-`System.reboot()`
+This functions allows you to use the inter-process communication system. The function send messages to another thread. The messages can be retrieved in two ways. The first one is through the function 
 
 
 ***
