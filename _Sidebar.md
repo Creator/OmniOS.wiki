@@ -1,4 +1,4 @@
 
 ###APIs
 =======
-[System API](https://github.com/TheOnlyCreator/TheOS/wiki/System-API)
+[System API](https://github.com/Creator/OmniOS/wiki/OmniOS-API)
