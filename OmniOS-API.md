@@ -94,9 +94,29 @@ This function allows you to get the name of a thread by passing the number as an
 
 Usage:  
 
-  `OmniOS.getName(threadNumber)`  
+`OmniOS.getName(threadNumber)`  
 
-  1. threadNumber: the number of the thread you want to get the name of.
+1. threadNumber: the number of the thread you want to get the name of.
 
-  Example:  
-  `OmniOS.getName(2)`
+Example:  
+`OmniOS.getName(2)`
+
+------
+
+## getRunning  
+
+The function returns the id of the currently running process.
+
+Usage:  
+
+`OmniOS.getRunning()`  
+
+-----------
+
+## getMessages  
+
+This function returns the messages sent to the process the function is called from.  
+
+Usage:  
+
+`OmniOS.getMessages()`  
