@@ -87,3 +87,16 @@ Example:
 `OmniOS.setSidebarTextColor(colors.orange)`  
 
 ------------------------------------------------
+
+## getName  
+
+This function allows you to get the name of a thread by passing the number as an argument.  
+
+Usage:  
+
+  `OmniOS.getName(threadNumber)`  
+
+  1. threadNumber: the number of the thread you want to get the name of.
+
+  Example:  
+  `OmniOS.getName(2)`
