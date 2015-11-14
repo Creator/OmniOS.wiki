@@ -6,11 +6,11 @@
 
 * [`launch`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#launch)
 * [`message`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#message)
-* [`setSidebarColor`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#setSidebarColor)
-* [`setSidebarTextColor`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#setSidebarTextColor)
+* [`setSidebarColor`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#setsidebarcolor)
+* [`setSidebarTextColor`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#setsidebartextcolor)
 * [`getName`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getName)  
-* [`getRunning`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getRunning)  
-* [`getMessages`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getMessages)
+* [`getRunning`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getrunning)  
+* [`getMessages`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getmessages)
 * [`broadcast`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#broadcast)  
 * [`switch`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#switch)  
 * [`list`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#list)
@@ -46,7 +46,7 @@ Example:
 
 ## message
 
-`message` allows you to use the inter-process communication system. The function sends messages to another thread. The messages can then be retrieved in two ways. The first one is through the function [`getMessages`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getMessages) or by putting `Kernel_messages` as the first argument to `coroutine.yield`.
+`message` allows you to use the inter-process communication system. The function sends messages to another thread. The messages can then be retrieved in two ways. The first one is through the function [`getMessages`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#getmessages) or by putting `Kernel_messages` as the first argument to `coroutine.yield`.
 
 Usage:  
 
