@@ -120,3 +120,21 @@ This function returns the messages sent to the process the function is called fr
 Usage:  
 
 `OmniOS.getMessages()`  
+
+------------------------
+
+## broadcast  
+
+This function is similar to [`message`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#message), but it sends the message to all the processes.  
+
+Usage:  
+
+`OmniOS.broadcast(message)`  
+
+1. message: the variable of any type sent to the other routines, including itself. That will change when I get time.  
+
+Example:  
+
+`OmniOS.broadcast("Hello, world!")`
+
+------------
