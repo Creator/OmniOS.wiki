@@ -138,3 +138,17 @@ Example:
 `OmniOS.broadcast("Hello, world!")`
 
 ------------
+
+## switch
+
+This function allows you to put another process in the foreground, that is to make it directly draw to the screen and catch be the only process catching the following events: `key`, `mouse_click`, `paste`, `char`, `terminate`, `mouse_scroll`, `mouse_drag`, `key_up`, `mouse_up`.
+
+Usage:  
+
+`OmniOS.switch(id)`
+
+1. id: the `id` of the process you are switching to.  
+
+Example:
+
+`OmniOS.switch(1)`
