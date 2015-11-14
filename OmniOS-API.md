@@ -15,12 +15,16 @@
 * [`switch`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#switch)  
 * [`list`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#list)
 
-### Variables
+### Variables:
 
 * [`tag`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#tag)  
 * [`version`](https://github.com/Creator/OmniOS/wiki/OmniOS-API#version)  
 
 ------------------------------------------------
+
+# Methods
+
+----------------------
 
 ## launch
 
@@ -164,3 +168,17 @@ Usage:
 `OmniOS.list()`
 
 ---------
+
+# Variables
+
+---------------
+
+## tag
+
+The build number of OmniOS. They always follow this pattern: `yy`.."w"..`ww`..`letter`.
+
+--------------------
+
+## version
+
+The version the project is in, like `alpha`, `beta`, or `1.0`.
