@@ -152,3 +152,5 @@ Usage:
 Example:
 
 `OmniOS.switch(1)`
+
+---------------------
